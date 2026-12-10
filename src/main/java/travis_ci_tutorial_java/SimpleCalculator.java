@@ -14,10 +14,18 @@ public class SimpleCalculator {
 	}
 
 	public int divide (int a, int b){
+		if (b == 0) {
+            throw new ArithmeticException("Cannot divide by zero");
+        }
+
 		return a / b; 
 	}
 
 	public double divide (double a, double b){
+		if (b == 0.0) {
+            throw new ArithmeticException("Cannot divide by zero");
+        }
+
 		return a / b; 
 	}
 }
